@@ -14,9 +14,6 @@ const MONTHS = [
 
 const BIMESTRES: { label: string; months: MonthName[] }[] = [
   { label: '1er Bimestre', months: ['Marzo', 'Abril'] },
-  { label: '2do Bimestre', months: ['Mayo', 'Junio', 'Julio'] },
-  { label: '3er Bimestre', months: ['Agosto', 'Septiembre'] },
-  { label: '4to Bimestre', months: ['Octubre', 'Noviembre'] },
 ]
 
 type MonthName = (typeof MONTHS)[number]
